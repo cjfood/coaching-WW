@@ -1,6 +1,6 @@
 // FILE TỰ ĐỘNG SINH - KHÔNG SỬA TRỰC TIẾP
 const coachingData = {
-  "lastUpdated": "30/11/2026 08:53:52",
+  "lastUpdated": "30/11/2026 08:54:25",
   "months": {
     "2026-07": {
       "currentTargetDays": 16.0,
